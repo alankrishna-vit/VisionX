@@ -24,8 +24,8 @@ We focus on using simple technology to improve daily life, promote productivity,
 ---
 
 ## 👥 Team
-- Team Name: Code Catalyst  
-- Members: (Your names here)  
+- Team Name: CODE-CATALYST  
+- Members: ALANKRISHNA, MADHAV, AADITH, AADITHYA 
 
 ---
 
